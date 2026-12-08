@@ -1,0 +1,34 @@
+ body{
+        background-color: #fff;
+        font-family: sans-serif;
+        font-weight: 15px;
+    }
+
+
+
+            
+h1{
+    text-align: center;
+    color: brown;
+}
+
+h2{
+     text-align:center;
+     color:brown;
+                    
+}
+h3{
+    text-align:center ;
+    color:brown;
+ }
+  img{
+    
+  }
+             h4{
+                text-align: center;
+                color:BROWN;
+                font-size: larger;
+             } 
+             img{
+                width:200px;
+             }
