@@ -1,0 +1,4 @@
+1. Le dossier de travail contient les fichiers en cours de modification, la zone de préparation (git add) regroupe les changements choisis pour le prochain commit, et l'historique (git commit) enregistre définitivement ces changements sous forme de versions.
+2. git status montre l'état des fichiers : avant git add, ils apparaissent comme modifiés ou non suivis (untracked) ; après, ils apparaissent comme prêts à être commités (staged), ce qui permet de vérifier ce qu'on va enregistrer.
+3. Un message clair explique ce qui a changé et pourquoi, ce qui rend l'historique lisible et facilite la relecture, la recherche d'un bug et le travail en équipe.
+4. Git est un outil de versionnement installé en local, qui gère l'historique du projet ; GitHub est un service en ligne qui héberge des dépôts Git et permet de les partager et d'y collaborer.
